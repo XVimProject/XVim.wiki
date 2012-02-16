@@ -13,6 +13,7 @@ So Ill go this way until getting the place I can't go further.
 
 ## What to implement
 So next step I'm going to implement the following.
+
 * navigation with [],{},()
 * [char]f[char] (like df")
 * Changing cursor color depending on the settings
