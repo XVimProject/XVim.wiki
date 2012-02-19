@@ -17,4 +17,4 @@ So next step I'm going to implement the following.
 * navigation with [],{},()
 * [char]f[char] (like df")
 * Changing cursor color depending on the settings
-* :make, :run command (This will invoke Build,and Run)
+* :make, :run command (This will invoke Build,and Run. This is original commands for XVim)
