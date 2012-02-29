@@ -18,3 +18,7 @@ So next step I'm going to implement the following.
 * [char]f[char] (like df")
 * Changing cursor color depending on the settings
 * :make, :run command (This will invoke Build,and Run. This is original commands for XVim)
+
+## Messages
+If you have any messages which are too trivial to make n new issue 
+write messages on [Message Board](https://github.com/JugglerShu/XVim/wiki/Message-Board)
