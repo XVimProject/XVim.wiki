@@ -1,6 +1,6 @@
 ## Apr 21 2012 (JugglerShu)
 Thanks to all the contributors and collaborators XVim has been known to the XCode developers.
-Here is some list which refer our project.
+Here is some list which refer to our project.
 
 * http://www.moongift.jp/2012/04/20120420/
 * http://doruby.kbmj.com/hogehoge/20120418/_Vim
