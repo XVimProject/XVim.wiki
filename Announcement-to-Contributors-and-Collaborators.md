@@ -1,4 +1,4 @@
-## Apr 21 2012 
+## Apr 21 2012 (JugglerShu)
 Thanks to all the contributors and collaborators XVim has been known to the XCode developers.
 Here is some list which refer our project.
 
