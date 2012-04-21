@@ -1,4 +1,3 @@
-
 ## Apr 21 2012 
 Thanks to all the contributors and collaborators XVim has been known to the XCode developers.
 Here is some list which refer our project.
@@ -7,8 +6,9 @@ Here is some list which refer our project.
 * http://doruby.kbmj.com/hogehoge/20120418/_Vim
 * http://mac.softpedia.com/get/Developer-Tools/XVim.shtml
 
+
 And here is an e-mail I get from softpedia.
-----
+
 Congratulations,
 
 XVim, one of your products, has been added to Softpedia's database of
