@@ -1,6 +1,6 @@
 If you made a donation comment here please. It will really motivate us. Thank you!
 
-* Thank you for XVim, it's great :)
+* Thank you for XVim, it's great :) - chasd00
 * just donated, sorry for the delay. thanks for all the work!
 * Thanks for XVim! - beepscore
 * Just donated. Thanks for bringing Vim to Xcode! - btedev
