@@ -1,7 +1,7 @@
 Thank you for watching my project.
 I'm currently working on this project and make the plugin more confortable for all the Vim users.
 
-I'm really new to git (previously I was using SVN) and might be something wrong with commiting or marging.
+I'm really new to git (previously I was using SVN) and might be something wrong with commiting or merging.
 Let me know if I am doing something not supposed to do or bad practice...
 
 ## What I'm thinking now...
