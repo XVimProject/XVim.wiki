@@ -8,3 +8,4 @@ If you made a donation comment here please. It will really motivate us. Thank yo
 * Just wanted to tell you that I've been looking for something like this for a while and I'm elated to find something that works. You're my hero lol.I'm actually brand new to Mac OS development (but not new to programming at all). I'd love to contribute to the project as I learn more.Thanks again!
 * Love it and use it every day! Great job :D - guinto
 * Donated today! Thanks for sharing XVim, so great!
+* Hi! XVim is amazing!!  My productivity is going to go up significantly. I looked for vi keybindings a couple years ago and there wasn't anything work looking trying.This is amazing! Thank you so much! I just donated $25 to Hands on Tokyo!  How cool that you're asking for donations - especially while you're looking for a job(!)This is a downpayment.  I'll donate again when I find my next gig.Thanks again, John Quillen
