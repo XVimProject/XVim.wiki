@@ -10,6 +10,3 @@ It might get into stuck...
 But I do not like to think too much and can not make any proceed.
 So Ill go this way until getting the place I can't go further.
 
-## Messages
-If you have any messages which are too trivial to make n new issue 
-write messages on [Message Board](https://github.com/JugglerShu/XVim/wiki/donattion-massge-to-XVim)
