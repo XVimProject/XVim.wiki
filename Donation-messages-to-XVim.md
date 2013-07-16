@@ -9,3 +9,4 @@ If you made a donation comment here please. It will really motivate us. Thank yo
 * Love it and use it every day! Great job :D - guinto
 * Donated today! Thanks for sharing XVim, so great!
 * Hi! XVim is amazing!!  My productivity is going to go up significantly. I looked for vi keybindings a couple years ago and there wasn't anything work looking trying.This is amazing! Thank you so much! I just donated $25 to Hands on Tokyo!  How cool that you're asking for donations - especially while you're looking for a job(!)This is a downpayment.  I'll donate again when I find my next gig.Thanks again, John Quillen
+* Donated today, what a great project! - Stephen Miller
