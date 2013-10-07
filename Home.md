@@ -1,12 +1,11 @@
-Thank you for watching my project.
-I'm currently working on this project and make the plugin more confortable for all the Vim users.
+Thank you for visiting XVim project wiki.
 
-I'm really new to git (previously I was using SVN) and might be something wrong with commiting or merging.
-Let me know if I am doing something not supposed to do or bad practice...
+XVim project uses wiki for...
+  - Summerize development status
+  - Message from users (mainly for donation messages)
 
-## What I'm thinking now...
-I don't know if the current basic design of the plugin can support further features of Vim...
-It might get into stuck... 
-But I do not like to think too much and can not make any proceed.
-So Ill go this way until getting the place I can't go further.
+This means XVim does not use wiki for documents for XVim users or detailed discussion of the development.
 
+## Menu
+- [View current development status](Development Status)
+- [Write donation message](Donation-messages-to-XVim)
