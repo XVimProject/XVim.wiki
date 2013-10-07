@@ -7,5 +7,5 @@ XVim project uses wiki for...
 This means XVim does not use wiki for documents for XVim users or detailed discussion of the development.
 
 ## Menu
-- [View current development status](Development Status)
+- [View current development status](Development-Status)
 - [Write donation message](Donation-messages-to-XVim)
