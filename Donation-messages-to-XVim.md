@@ -12,3 +12,4 @@ If you made a donation comment here please. It will really motivate us. Thank yo
 * Donated today, what a great project! - Stephen Miller
 * Thank you for creating this plugin.  Used with CodePilot, it's a serious productivity boost to XCode. Really appreciate the good work JugglerShu & contributors! - johnathanz
 * XVim is awesome, thanks for creating it! - seertaak
+* Thanks Shu for bringing VI to Xcode!  Donated to Global Giving Project. - davidquon
