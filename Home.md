@@ -8,4 +8,5 @@ This means XVim does not use wiki for documents for XVim users or detailed discu
 
 ## Menu
 - [View current development status](wiki/Development-Status)
+- [Contribute to the project](wiki/Contribution)
 - [Write donation message](wiki/Donation-messages-to-XVim)
