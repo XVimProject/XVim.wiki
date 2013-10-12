@@ -3,6 +3,7 @@ Thank you for visiting XVim project wiki.
 XVim project uses wiki for...
   - Summerize development status
   - Message from users
+
 This means XVim does not use wiki for documents for XVim users or detailed discussion of the development.
 
 ## Menu
