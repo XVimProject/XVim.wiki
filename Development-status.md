@@ -13,6 +13,7 @@
  The new features includes
  - Replace mode
  - Block Insertion
+ - Command Execution by "!"
 
  More features to implement under 2.0-dev will be added.
 
