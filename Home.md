@@ -1,6 +1,6 @@
 Thank you for visiting XVim project wiki.
 
-XVim project uses wiki for...
+XVim project uses the wiki for...
   - Summerize development status
   - Message from users
 
