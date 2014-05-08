@@ -1,5 +1,5 @@
 If you made a donation comment here please. It will really motivate us. Thank you!
-
+* Just donated, thank you for XVim, it's super great :) - stefanogonek
 * Just donated to the Japan Earthquake Fund (Global Giving) - ZillaG
 * Just donated, thank you all for this! - kujohn
 * Thank you for XVim, it's great :) - chasd00
