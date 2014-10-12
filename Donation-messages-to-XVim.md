@@ -17,3 +17,4 @@ If you made a donation comment here please. It will really motivate us. Thank yo
 * Just donated.  Thank you so much for this project.  Vi is important to my productivity and, before I discovered this, I was using a separate editing environment. - sbaker25
 * I can finally use Xcode! Thank you so much for your hard work. - bug eats
 * Just donated to the GlobalGiving Project. Thanks for creating XVim! ^_^ - amylim
+* Donated to Hands On Tokyo. Thanks for XVim! - marcisme
