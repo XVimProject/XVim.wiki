@@ -18,3 +18,4 @@ If you made a donation comment here please. It will really motivate us. Thank yo
 * I can finally use Xcode! Thank you so much for your hard work. - bug eats
 * Just donated to the GlobalGiving Project. Thanks for creating XVim! ^_^ - amylim
 * Donated to Hands On Tokyo. Thanks for XVim! - marcisme
+* Donated to support the project - thanks for saving my teeth, I was grinding them quite a bit while using XCode before :+1: 
