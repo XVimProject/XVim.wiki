@@ -1,4 +1,5 @@
-
+***
+Just a quick one to say your work is amazing. Using vim inside Xcode whilst hacking together my favourite stuff is awesome!
 ***
 Just to say - a great tool, keep it up!!
 ***
