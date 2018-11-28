@@ -1,5 +1,5 @@
 If you made a donation comment here please. It will really motivate us. Thank you!
-* Donated after feeling happy for using XCode. This brightens my daily job. Thank you SO MUCH.  - alan
+* Thank you so much for bringing vim into XCode. This brightens my day to day. Thank you SO MUCH.  - alan
 * Just donated, thank you for XVim, it's super great :) - stefanogonek
 * Just donated to the Japan Earthquake Fund (Global Giving) - ZillaG
 * Just donated, thank you all for this! - kujohn
